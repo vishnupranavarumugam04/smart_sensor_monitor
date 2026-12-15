@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# ROS 2 build files
+build/
+install/
+log/
+
+# Runtime logs
+*.csv
+
+# Virtual environments
+venv/
+.env/
+
