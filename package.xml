@@ -4,7 +4,7 @@
   <name>smart_sensor_monitor</name>
   <version>0.1.0</version>
   <description>ROS 2-based industrial motor health monitoring with simulated sensors, fault detection, recovery monitoring, and CSV logging.</description>
-  <maintainer email="YOUR_EMAIL_ADDRESS">Vishnu Pranav</maintainer>
+  <maintainer email="vishnupranav.dev@gmail.com">Vishnu Pranav</maintainer>
   <license>MIT</license>
 
   <depend>rclpy</depend>
